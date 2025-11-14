@@ -1,23 +1,23 @@
-This is an Android application with a login and registration screen. The application was built using Java and XML, and features a modern UI with custom backgrounds, icons, and buttons.
+Đây là một ứng dụng Android với màn hình đăng nhập và đăng ký. Ứng dụng được xây dựng bằng Java và XML, và có giao diện người dùng hiện đại với nền, biểu tượng và các nút tùy chỉnh.
 
-**Features:**
+**Tính năng:**
 
-* **Login Screen:**
-    * Email and password authentication.
-    * Social login with Facebook and Google.
-    * A link to the registration screen for new users.
-* **Registration Screen:**
-    * A form to collect the user's name, email, and password.
-    * A link to the login screen for existing users.
+* **Màn hình đăng nhập:**
+    * Xác thực email và mật khẩu.
+    * Đăng nhập xã hội với Facebook và Google.
+    * Một liên kết đến màn hình đăng ký cho người dùng mới.
+* **Màn hình đăng ký:**
+    * Một biểu mẫu để thu thập tên, email và mật khẩu của người dùng.
+    * Một liên kết đến màn hình đăng nhập cho người dùng hiện tại.
 
-**Technologies Used:**
+**Công nghệ được sử dụng:**
 
-* **Java:** The application logic is written in Java.
-* **XML:** The application's layouts are defined in XML, using `ConstraintLayout` to create a responsive and flexible UI.
-* **Android Studio:** The application was developed in Android Studio.
+* **Java:** Logic ứng dụng được viết bằng Java.
+* **XML:** Bố cục của ứng dụng được xác định trong XML, sử dụng `ConstraintLayout` để tạo giao diện người dùng đáp ứng và linh hoạt.
+* **Android Studio:** Ứng dụng được phát triển trong Android Studio.
 
-**How to Run the Application:**
+**Cách chạy ứng dụng:**
 
-1.  Open the project in Android Studio.
-2.  Connect an Android device or start an emulator.
-3.  Click the "Run" button in Android Studio.
+1. Mở dự án trong Android Studio.
+2. Kết nối thiết bị Android hoặc khởi động trình giả lập.
+3. Nhấp vào nút "Run" trong Android Studio.
